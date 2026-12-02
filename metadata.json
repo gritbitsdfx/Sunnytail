@@ -1,0 +1,6 @@
+{
+  "name": "Sunnytail Goods",
+  "description": "Curated everyday pet gear, vet-vetted nutrition, starter kits, and calm one-on-one neighborhood grooming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

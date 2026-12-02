@@ -1,0 +1,642 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunnytail Goods — Pet Store &amp; Grooming</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a34f80f76ed4aaaa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C87D55',
+        'light-primary': '#15422E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E5A44',
+        'light-on-primary-container': '#A0CFB4',
+        'light-secondary': '#8E4D2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEAA7F',
+        'light-on-secondary-container': '#783D1A',
+        'light-tertiary': '#5B2D2F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#764345',
+        'light-on-tertiary-container': '#F8B3B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF6',
+        'light-surface-dim': '#D9DAD7',
+        'light-surface-bright': '#F9FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F0',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E8E8E5',
+        'light-surface-container-highest': '#E2E3DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C9C1',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#F0F1ED',
+        'light-inverse-primary': '#A2D1B5',
+        'dark-primary': '#A2D1B5',
+        'dark-on-primary': '#073824',
+        'dark-primary-container': '#2E5A44',
+        'dark-on-primary-container': '#A0CFB4',
+        'dark-secondary': '#FFB691',
+        'dark-on-secondary': '#542101',
+        'dark-secondary-container': '#713714',
+        'dark-on-secondary-container': '#F4A277',
+        'dark-tertiary': '#FAB5B6',
+        'dark-on-tertiary': '#4F2325',
+        'dark-tertiary-container': '#764345',
+        'dark-on-tertiary-container': '#F8B3B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3DF',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-surface-container-highest': '#333533',
+        'dark-on-surface': '#E2E3DF',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C1C9C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E2E3DF',
+        'dark-inverse-on-surface': '#2E312F',
+        'dark-inverse-primary': '#3B6750',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&amp;family=Outfit:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-6">
+        <a href="#" class="flex items-center gap-2.5 text-light-primary">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pets</span>
+          </span>
+          <span class="font-headline text-headline-sm text-light-on-surface tracking-tight" data-design-text-token="headline-sm">Sunnytail Goods</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="#best-sellers" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="#starter-kits" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Starter Kits</a>
+          <a href="#grooming" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Grooming</a>
+          <a href="#our-story" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Our Story</a>
+          <a href="#reviews" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Care Guide</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          </button>
+
+          <button id="bag-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+            <span id="bag-count" class="absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm flex items-center justify-center tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Full-Bleed Hero Banner -->
+      <section class="max-w-7xl mx-auto px-page-margin pt-6 pb-section">
+        <div class="relative overflow-hidden rounded-xl bg-light-primary min-h-[520px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-xJZO6JyMOHxX2xNzoj3qQWSdIJPKdRbAx7ZajH_w0Xhdf8hJsLDduUMZW-uViqE8aZHcr-FnYcWWZiIzoEh5_5B2X3hwKr3IkEdAeKD3wsfYHJjGD7-TPcHT4DPQrc6AuVrVRXLuyHNui2kHM_hm-q9CD9x2fC5UarOoj3GZsKubFgIw8ucge7mnWTnmYP2RfGp4k7OrFa_mH39wSwAr8L1UKDowJdKGSl4HPGvsrNzqWNQrIBUbpA" alt="Golden retriever puppy and tabby cat resting together on a warm oat-linen sofa" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="12d2302151e7baa9===../../images/hero_pet_store.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-inverse-surface/90 via-light-inverse-surface/65 to-light-inverse-surface/10"></div>
+
+          <div class="relative z-10 max-w-xl p-8 md:p-12 flex flex-col items-start gap-6">
+            <span class="inline-flex items-center gap-2 rounded-full bg-light-surface-container-lowest/90 text-light-primary px-4 py-1.5 font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span>New Adopter &amp; Everyday Outfitter</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-inverse-on-surface text-balance">Everything for their happiest days</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface/90 text-pretty max-w-prose">Thoughtfully vetted nutrition, cozy beds, and gentle neighborhood grooming designed for first-time adopters and lifelong companions.</p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#starter-kits" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-inverse-on-surface">
+                <span data-design-text-token="label-lg">Shop Starter Kits</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#grooming" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-inverse-on-surface">
+                <span data-design-text-token="label-lg">Book Grooming</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pet-Type Toggle & Curated Starter Bundles -->
+      <section id="starter-kits" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div class="max-w-xl">
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-2" data-design-text-token="headline-lg">Curated starter bundles</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Everything a new puppy or kitten needs on day one, bundled together at 15% savings.</p>
+          </div>
+
+          <!-- Pet-Type Toggle -->
+          <div role="group" aria-label="Filter by pet type" class="flex flex-wrap items-center gap-3">
+            <button data-pet-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="pet-filter-btn inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined" aria-hidden="true">pets</span>
+              <span data-design-text-token="label-lg">All Pets</span>
+            </button>
+
+            <button data-pet-filter="dog" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="pet-filter-btn inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">For Dogs</span>
+            </button>
+
+            <button data-pet-filter="cat" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="pet-filter-btn inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">For Cats</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <!-- Bundle Card 1: Puppy -->
+          <a href="#best-sellers" data-pet-type="dog" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="filterable-item group flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5 hover:bg-light-surface-container">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcAa7IqkE6oOuTPSEBZyueOkNsC1FE2gpq1dcjARFDTvmvjUhoM2INTBcFTWZM_GKdsc1zNdJimTuRP_5FPEM06HsYQTqIrWyXX4si7wqfdI9KmK5Eh1Zritu2kRFujcI6qMsdMfUjoulLJ2nQ0zUCiFObMaZhPWL4Z7eo_BUxOk098qwqva1cTL5AH3EGoR-qF8HppiDs00Yx1QvteTSe3t9aHLHf4VKd1lF2QlWbB401-jtDwTS3hdw" alt="Puppy Welcome Bundle with braided leash, ceramic bowl, collar, and treats" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="7a5fc02fbf58edba===../../images/bundle_puppy_kit.jpg">
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Save $18</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$94.00</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Puppy Welcome Bundle</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Soft cotton rope leash, ceramic slow-feeder bowl, adjustable collar, and salmon training bites.</p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Explore Puppy Kit</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Bundle Card 2: Kitten -->
+          <a href="#best-sellers" data-pet-type="cat" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="filterable-item group flex flex-col rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5 hover:bg-light-surface-container">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDh4ObuSdTHi_VBulnqL4QTgYhU6-cQsZcoOd58-4_ShAx4WZLojAval13rCnAEZyArO4AaMEKBqVWtN2Egq5fzMjjVRUraqpG9Y7XXJgTb2NuLtPxbmznUt0WyUPTRbZbPTVqVcYbpIGOou-utzCRUvYdAa7pXu-UKDQfU_HROggcOt980_IkQBpwbmlcw2tMKxhdfXD0JClhgk4Jq5dV3dRJRzcGnDdqtQiLRwn-heO6ZKxaogFhphORgWQ" alt="Kitten Cozy Starter Kit with sisal scratcher, felt toys, ceramic dish, and knit blanket" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="56f66a3338a65bc1===../../images/bundle_kitten_kit.jpg">
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Save $14</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$78.00</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Kitten Cozy Starter Kit</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Woven sisal scratcher pad, organic catnip felt mice, whisker-friendly bowl, and knit nap blanket.</p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Explore Kitten Kit</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Best-Sellers 4-Column Product Grid -->
+      <section id="best-sellers" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-2" data-design-text-token="headline-lg">Everyday best-sellers</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Durable gear, clean-ingredient treats, and comfort staples tested by neighborhood pets.</p>
+          </div>
+          <a href="#best-sellers" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+            <span>View all goods</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Product 1 -->
+          <article data-pet-type="dog" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="filterable-item flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5">
+            <div>
+              <div class="aspect-square w-full overflow-hidden rounded-DEFAULT bg-light-surface-container-low mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqLlZsVa_dghjcAttWpgiw6L1QBaUwMTpGN2fbhtxV0lpR8zUiNudHudW1-DFTAG9MQM0ggeInlOEAR5P-6Wonea6tWGyHuJL2hrj48gi5ZiCXAQzPErr7Qb6h2yj_AUHisXZMN6AOGq8B_tzm1w64F50cPHXPg8fjqAqiHAafOCuo_1Pr4LNjOzGmxR_H1c1jXOJBlFHAih_ltxKf8MA4bMkWu_bOTFXoueR7slSOMzrXyitg0o4jmUs" alt="Meadow Rope Leash in forest green and warm clay" class="w-full h-full object-cover" data-stitch-original-src="341b952d45b163cc===../../images/prod_rope_leash.jpg">
+              </div>
+              <header class="mb-4">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Walks &amp; Gear</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$34.00</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Meadow Rope Leash</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Soft-grip braided cotton, 6ft</p>
+              </header>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low text-light-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                <span class="btn-label" data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-pet-type="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="filterable-item flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5">
+            <div>
+              <div class="aspect-square w-full overflow-hidden rounded-DEFAULT bg-light-surface-container-low mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCwHYxzzFpIEZCxUCj8UnQZsMTgiFuJDJI-LlKpiGS06S0j1Vj6T78rsPQLdpP4LNaejwWPXxNKmJTfjUKeMuEhJuQgmxw3PmFVvmZ2lsZIdWDX9xxbdMs_2O3nmiyoHZDfnSVE4uZ6kmyLn1OY9H-EqxZu7UTMlpb0I27LCJeEsXlHhITiNIsyPSrg_wntUaddstv9SHXJ5DY3owGAbHKIK1R32Vgcdq-zKEm_EKwRoijNoY_NcNs1g" alt="Cloud Nine Ortho Bed in oat beige with sage piping" class="w-full h-full object-cover" data-stitch-original-src="7f4f0a06a36cc7ee===../../images/prod_ortho_bed.jpg">
+              </div>
+              <header class="mb-4">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Sleep &amp; Comfort</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$88.00</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cloud Nine Ortho Bed</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Washable linen cover, memory foam</p>
+              </header>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low text-light-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                <span class="btn-label" data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-pet-type="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="filterable-item flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5">
+            <div>
+              <div class="aspect-square w-full overflow-hidden rounded-DEFAULT bg-light-surface-container-low mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJothH7HVc9DvNEVRIjpsdYebTOjOdeLXqagEB64oDATYmZxXwaLvVd-dPdpbQHukYt-fbWrP_D-yZbBd1sr4K3wzFV3PFm4J-KMw0JdwpqHsZCW_SNjeKw_D_cra1g1Apjl6UklG4S_jGWnvNQQXcf5N4FxeindLssjHEgBzQNBOHXaFPqIh-c-QOq5iuqvQwbyD0WJMUM0gApByqAbO_1KwVbgsy42E_hvX3Z6EACtfHUOkItL1LKJCdFv-u" alt="Terra Snuffle and Lick Enrichment Mat" class="w-full h-full object-cover" data-stitch-original-src="26ccdf88fcd91ffc===../../images/prod_enrichment_mat.jpg">
+              </div>
+              <header class="mb-4">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Enrichment</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$26.00</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Terra Snuffle Mat</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Food-grade silicone, slow-feeding</p>
+              </header>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low text-light-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                <span class="btn-label" data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-pet-type="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="filterable-item flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-0.5">
+            <div>
+              <div class="aspect-square w-full overflow-hidden rounded-DEFAULT bg-light-surface-container-low mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBonP_qsCdif5k8sf1XveEoFSUQZ05h19VNzcdyIxIpmIR-3j55UID3ldYrGGbNLhPdiR-euo3qvVs9Ji8Ccz3ZGTELkKRKxcgOeIRV3RnEQi-krHG4UsBSyaWB5kvXLlatRppSPtMyQs-vWuPb8iCZoz8EUsHLTgoRgvezG1G1XTkB10S8Jw1h-e1TjdaQzUV25UocSObFi0nRuiFju-gM3b2CgHY32pH4Alce5alBxVENgqAA8ugthYPdGZU" alt="Wild Salmon Freeze-Dried Bites pouch" class="w-full h-full object-cover" data-stitch-original-src="f722e08dff3c6152===../../images/prod_freeze_treats.jpg">
+              </div>
+              <header class="mb-4">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Treats</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">$18.50</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Wild Salmon Bites</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Single-ingredient freeze-dried, 4 oz</p>
+              </header>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low text-light-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">add_shopping_cart</span>
+                <span class="btn-label" data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Grooming Spotlight Banner -->
+      <section id="grooming" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="rounded-xl bg-light-primary-container text-light-on-primary overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-7 p-8 md:p-12 flex flex-col items-start gap-6">
+            <span class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary-container px-4 py-1.5 font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined" aria-hidden="true">content_cut</span>
+              <span>Neighborhood Grooming Studio</span>
+            </span>
+
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary text-balance" data-design-text-token="display-md">Calm, one-on-one grooming for shy &amp; new pets</h2>
+
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">No noisy kennels or rushed dryers. Our certified stylists use botanical oat shampoos and unhurried sessions tailored for puppies, kittens, and sensitive coats.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full pt-2">
+              <div class="rounded-md bg-light-primary/60 p-4">
+                <p class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">First-Bath Intro</p>
+                <p class="font-mono text-mono-sm text-light-on-primary-container tabular-nums" data-design-text-token="mono-sm">45 min · $45</p>
+              </div>
+              <div class="rounded-md bg-light-primary/60 p-4">
+                <p class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Full Coat Refresh</p>
+                <p class="font-mono text-mono-sm text-light-on-primary-container tabular-nums" data-design-text-token="mono-sm">90 min · $85</p>
+              </div>
+              <div class="rounded-md bg-light-primary/60 p-4">
+                <p class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Cat Quiet Trim</p>
+                <p class="font-mono text-mono-sm text-light-on-primary-container tabular-nums" data-design-text-token="mono-sm">60 min · $70</p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-lg">Reserve a Grooming Slot</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 h-full min-h-[320px]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgt2ghJ2D-NrPfF2M4tDEWI0C1kIytCxwQtou3yv3uPMFuprZmoqKVGALalLC6fJ2Fnv7AdWPOhy_-uYkRitIVZKUvGqfryXUliUYp_IqmOWQD9-T-rdvdKB4Zn3b-W0hdZvwhMtWKghDolXcQ0tgc_aSbdbf2wO1x8XFoRUFpjCaGL4uZ9WsEzcpqNBojSgUuKspTn1s9JJMHyPvWqqs_B45UbOac72dr0xMMo0U8cYqgixUCDX5E4Q" alt="Calm sunlit grooming studio with a groomer brushing an Australian Shepherd" class="w-full h-full object-cover" data-stitch-original-src="2e2db891f5ed4659===../../images/grooming_salon.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us & Our Story -->
+      <section id="our-story" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-lg bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXZkFGtB2WC9wmDspajnuQYy9KqNpLV6KL6pq8PolR-OF5ANsKHfd7bJxjoK0arHMEo41p3nppTI-NIcEr7LEUzeCxYxcTclW43PNNWl3VQny24-rc-EPch3Q4APF69mGTjYH_UCBMEihUkblKYK80reeqyxK6iPeA6-BNMxpJ9bq5PMXafmieOSncHwybBHzHyHjopgy9xnkqDC52nO_md2Kk2LuERZ-s5OHV1uMfyoq1T41YLERbx9rgYQBWkg" alt="Sunnytail Goods founders Claire and Mateo in their sunlit neighborhood pet shop with their golden retriever" class="w-full h-full object-cover" data-stitch-original-src="627484637b9877d5===../../images/about_story_founders.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col items-start gap-5">
+            <span class="inline-flex items-center gap-2 rounded-full bg-light-surface-variant text-light-on-surface-variant px-4 py-1.5 font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">favorite</span>
+              <span>About Us &amp; Our Story</span>
+            </span>
+
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Started with one rescue pup and a promise</h2>
+
+            <div class="flex flex-col gap-3 max-w-prose">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Sunnytail Goods began in 2021 when founders Claire and Mateo brought home Barnaby, a shy rescue retriever who was overwhelmed by crowded big-box pet aisles and noisy grooming rooms.</p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">We opened our Maplewood shop to make those first weeks home calmer—curating vet-checked nutrition, durable everyday gear, and unhurried one-on-one grooming under one roof.</p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-6 w-full pt-4 border-t border-light-outline-variant">
+              <div>
+                <p class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm">2021</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Founded in Maplewood</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm">100%</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vet-vetted ingredients</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm">40+</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Local rescue partners</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Adopter Reviews -->
+      <section id="reviews" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="mb-8">
+          <h2 class="font-headline text-headline-lg text-light-on-surface mb-2" data-design-text-token="headline-lg">Loved by neighborhood pet parents</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Rated 4.9 out of 5 across 640+ local adopters and regulars.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest p-6 shadow-sm border border-light-outline-variant flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-1 text-accent mb-3" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-2" data-design-text-token="title-lg">Everything we needed for day one</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">The Puppy Welcome Bundle saved us three separate trips, and the groomer was so gentle for Milo&#39;s very first bath.</p>
+            </div>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Maya R. · Adopted Milo, 12 wks</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest p-6 shadow-sm border border-light-outline-variant flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-1 text-accent mb-3" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-2" data-design-text-token="title-lg">Our rescue cat actually loves the carrier</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">The knit nap blanket and sisal scratcher helped Juniper settle in within two days. Same-day local delivery was a lifesaver.</p>
+            </div>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Daniel K. · Adopted Juniper, 1 yr</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest p-6 shadow-sm border border-light-outline-variant flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-1 text-accent mb-3" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-2" data-design-text-token="title-lg">Best rope leash we have owned</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Six months of rainy morning walks and the Meadow Rope Leash still looks brand new. Worth every penny.</p>
+            </div>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Priya S. · Dog parent to Barnaby</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-section">
+      <div class="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pets</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sunnytail Goods</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Curated everyday pet gear, clean nutrition, and calm neighborhood grooming.</p>
+        </div>
+
+        <div>
+          <h3 class="font-title text-title-md text-light-on-surface mb-3" data-design-text-token="title-md">Shop</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+            <li><a href="#starter-kits" class="hover:text-light-primary">Puppy Starter Kits</a></li>
+            <li><a href="#starter-kits" class="hover:text-light-primary">Kitten Starter Kits</a></li>
+            <li><a href="#best-sellers" class="hover:text-light-primary">Walks &amp; Gear</a></li>
+            <li><a href="#best-sellers" class="hover:text-light-primary">Treats &amp; Nutrition</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-title text-title-md text-light-on-surface mb-3" data-design-text-token="title-md">Grooming</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+            <li><a href="#grooming" class="hover:text-light-primary">First-Bath Intro</a></li>
+            <li><a href="#grooming" class="hover:text-light-primary">Full Coat Refresh</a></li>
+            <li><a href="#grooming" class="hover:text-light-primary">Cat Quiet Trim</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-title text-title-md text-light-on-surface mb-3" data-design-text-token="title-md">Visit Us</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant mb-1" data-design-text-token="body-md">418 Maplewood Ave, Suite B</p>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Open Tue–Sun · 9am – 6pm</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      let bagCount = 0;
+      const bagBadge = document.getElementById('bag-count');
+      const addButtons = document.querySelectorAll('.add-to-bag-btn');
+
+      addButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          bagCount += 1;
+          if (bagBadge) {
+            bagBadge.textContent = String(bagCount);
+          }
+          const label = btn.querySelector('.btn-label');
+          if (label) {
+            const original = label.textContent;
+            label.textContent = 'Added!';
+            setTimeout(() => {
+              label.textContent = original;
+            }, 1000);
+          }
+        });
+      });
+
+      const filterButtons = document.querySelectorAll('.pet-filter-btn');
+      const filterableItems = document.querySelectorAll('.filterable-item');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-pet-filter');
+
+          filterButtons.forEach((b) => {
+            const isActive = b === btn;
+            b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            if (isActive) {
+              b.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+              b.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              b.classList.remove('bg-light-primary', 'text-light-on-primary');
+              b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            }
+          });
+
+          filterableItems.forEach((item) => {
+            const type = item.getAttribute('data-pet-type');
+            if (selected === 'all' || type === 'all' || type === selected) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
